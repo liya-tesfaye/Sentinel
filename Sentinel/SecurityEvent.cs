@@ -54,7 +54,7 @@ namespace Sentinel
 
         public abstract string EventType { get; }
 
-        public abstract string GetEventDetails();
+        public abstract string GetDescription();
 
         public override string ToString() =>     
             $"[{Timestamp:MMM dd HH:mm:ss}] {EventType,-22} {GetDescription()}";
