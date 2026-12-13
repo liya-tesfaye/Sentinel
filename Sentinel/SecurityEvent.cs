@@ -13,9 +13,9 @@ namespace Sentinel
 
         protected SecurityEvent(DateTime timestamp, string sourceIp, string username)
         {
-            _timestamp = timestamp;
-            _sourceIp = sourceIp;
-            _username = username;
+            Timestamp = timestamp;
+            SourceIp = sourceIp;
+            Username = username;
         }
 
         public DateTime Timestamp

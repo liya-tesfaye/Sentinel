@@ -10,7 +10,7 @@ namespace Sentinel
         public string Command { get; }
 
         public PrivilegeEscalationEvent(DateTime timestamp, string sourceIp, string username, string targetUser, string command)
-            : base(timestamp, "local", username)
+            : base(timestamp, sourceIp, username)
         {
             TargetUser = targetUser;
             Command = command;
